@@ -1,0 +1,29 @@
+﻿Item Name,Link,Notes,Price,Purpose,Qty,St
+TPA3116D2 3 O/p Class-D Amp,,,650,Main Amp,1,Done
+30W 8 ohm 5.25” Full Range Speaker,"Gautham Elec., Bengaluru",,600,Mid Output,2,Done
+2 inch 8 ohm Tweeter,"Gautham Elec., Bengaluru",,187,High Output,2,Done
+Raspberry Pi B+,,,4000,AI support,1,Done
+USB Microphone,https://www.amazon.in/gp/product/B0C6QQ8T4M/ref=ewc_pr_img_3?smid=A22IYW214TAV5A&psc=1,,229,Command,1,Not started
+32 GB SD card,,,249,OS Install,1,Done
+"5 V, 3 A POWER",,,,Power to Rasp.,1,Done
+18 and 22 Gauge wire,Chakku,,,Speaker and Player,5m each,Not started
+"Charging Port ","Gautham Elec., Bengaluru",,15,Input,1,Done
+Speaker Box,https://www.amazon.in/gp/product/B0CGF345DY/ref=ewc_pr_img_4?smid=A2FHHF1RD0P49F&th=1,,,Cabinet,"2 ",Not started
+Rubber Feet,Chakku / Nagesh,,,Isolation,8,Not started
+Acoustic / Glass Wool,Gole Bazaar,,,Reduce Reflection,200-300 g,Not started
+Leather Sheet,https://amzn.in/d/0cdEmiuV,,198,Cabinet Cover,55” x 43”,Not started
+Push Button,,,5,Navigation,1,Not started
+Glue + Nails,,,200,For Cabinet,,Done
+MP3 Player,"Chikpet, Bengaluru",,179,"AUX, Bluetooth, USB",1,Done
+10” Subwoofer 8 ohm,,,999,"Bass Output ",1,Done
+"24V, 6A Power Supply ","Chadni Chowk, https://robu.in/product/150w-ac-dc-buck-converter-100v-240v-24v-6a-9a-step-power-supply-module/?gad_source=1&gad_campaignid=21296336107&gclid=CjwKCAiA-__MBhAKEiwASBmsBAF9tbAiO-rZ-hhKNsVshgQRDELF8jVfaj1v4a7l67ICK3N15JhSbRoCDDgQAvD_BwEolkata",,600,Power to Amp,1,Done
+6.35 mm Female Audio Port,,,120,"Input and Output ",2,Done
+3.5mm male to 6.35mm female,,,,Converter,1,Done
+Cooling Fan,,,,Cooling IC,2,Done
+"Breadboard ",,,100,"PreAmp Circuit ",2,Done
+OLED display,,,249,Display,1,Done
+Metal plate,,,,PreAmp Outer plate,12” x 6”,Not started
+Metal Grill Mesh,https://www.amazon.in/dp/B0F5NXH8DX?psc=1&ref_=cm_sw_r_cp_ud_ct_FT520XCNE3FB3JQQ0R3Z,,257,Cabinet Protection Grill,3’ x 2’,Not started
+5A Fuse Switch Power Socket,https://amzn.in/d/03vGep1O,,110,Power Socket,1,Not started
+Bass Reflex Tube,"Chadni Chowk, Kolkata",,40,Bass reflex,2,Done
+3.5 mm Female Audio Port,"Chadni Chowk, Kolkata",,60,Input and Phones Output,3,Done
